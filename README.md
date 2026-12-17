@@ -164,50 +164,7 @@ Solar-Cast/
 └── README.md
 ```
 
-*Directory names are illustrative and should match the final repository.*
 
-## ⚙️ Installation & Setup
-
-### 1. Clone the Repository
-
-```bash
-git clone YOUR_REPOSITORY_URL
-cd Solar-Cast
-```
-
-### 2. Create a Virtual Environment
-
-```bash
-python -m venv solar_env
-```
-
-Activate the environment:
-
-```bash
-# Windows
-solar_env\Scripts\activate
-
-# Linux / macOS
-source solar_env/bin/activate
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Run the Application
-
-```bash
-python app.py
-```
-
-Open the application in your browser at:
-
-```text
-http://localhost:5000
-```
 
 ## 🚀 Applications
 

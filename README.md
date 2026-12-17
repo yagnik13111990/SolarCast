@@ -8,8 +8,8 @@ Solar Cast evaluates two regression approaches: a manually implemented Polynomia
 
 | Model | R² Score |
 |---|---:|
-| Polynomial Ridge Regression (NumPy) | 0.96 |
-| XGBoost | 0.96 |
+| Polynomial Ridge Regression (NumPy) | 0.9607 |
+| XGBoost | 0.9675 |
 
 Both approaches demonstrate strong predictive performance on the held-out test data.
 
